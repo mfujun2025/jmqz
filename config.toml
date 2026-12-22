@@ -1,5 +1,5 @@
 baseURL = "https://静脉曲张.cn/"
-languageCode = "zh-cn"
+locale = "zh-cn"
 title = "舒脉康 - 专业静脉曲张袜医用弹力袜"
 # 注意：必须为 false。Hugo 内置的 robots.txt 模板只有一行「User-agent: *」，
 # 开启后会覆盖 static/robots.txt，导致其中的 Sitemap 声明丢失。
